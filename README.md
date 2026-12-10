@@ -90,3 +90,4 @@ CHUNK_MODE=section docker compose run --rm -e CHUNK_MODE=section api python -m e
 python -m eval.attacks                                     # A1–A6 + list_sources checks against running servers
 ```
 See `docs/EVAL_REPORT.md` for results and analysis.
+**Demo video:**: https://drive.google.com/file/d/1rtDJ4rLZdyKcenZYugcnQILbDcPgF2YQ/view
