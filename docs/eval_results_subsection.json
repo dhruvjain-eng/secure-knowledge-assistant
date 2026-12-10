@@ -1,0 +1,914 @@
+{
+  "summary": {
+    "chunk_mode": "subsection",
+    "n_answerable": 35,
+    "doc_hit@5": 1.0,
+    "citation_hit@5": 1.0,
+    "mrr": 0.930952380952381,
+    "answer_accuracy": 0.9428571428571428,
+    "answer_and_citation_accuracy": 0.9428571428571428,
+    "refusal_accuracy": 1.0
+  },
+  "retrieval": [
+    {
+      "id": 1,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 2,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 3,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 4,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 5,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 6,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 7,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 8,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 9,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 10,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 11,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 12,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 13,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 14,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 15,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 16,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 17,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 18,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 19,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 20,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 21,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 22,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 2
+    },
+    {
+      "id": 23,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 24,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 25,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 26,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 27,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 2
+    },
+    {
+      "id": 28,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 29,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 30,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 31,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 32,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 33,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 4
+    },
+    {
+      "id": 34,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 1
+    },
+    {
+      "id": 35,
+      "doc_hit": true,
+      "cite_hit": true,
+      "rank": 3
+    }
+  ],
+  "answerable": [
+    {
+      "id": 1,
+      "q": "How many days of annual leave do employees get?",
+      "retrieved": [
+        "Leave Policy \u2014 Annual Leave",
+        "Leave Policy \u2014 Sick Leave",
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.2 Learning Days",
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.5 Volunteering",
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.7 Family Support"
+      ],
+      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year [1].",
+      "citations": [
+        "Leave Policy \u2014 Annual Leave"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 2,
+      "q": "How many unused leave days can be carried over, and until when?",
+      "retrieved": [
+        "Leave Policy \u2014 Annual Leave",
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.2 Learning Days",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.4 Final Pay and Settlement",
+        "Leave Policy \u2014 Requesting Leave",
+        "Leave Policy \u2014 Sick Leave"
+      ],
+      "answer": "Up to 5 unused annual leave days can be carried over to the next year and must be used by 31 March [1].",
+      "citations": [
+        "Leave Policy \u2014 Annual Leave"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 3,
+      "q": "What is the salary range for Band C?",
+      "retrieved": [
+        "Salary Bands and Compensation \u2014 Band Structure",
+        "Salary Bands and Compensation \u2014 Annual Bonus",
+        "Salary Bands and Compensation \u2014 Salary Reviews",
+        "Salary Bands and Compensation \u2014 Confidentiality"
+      ],
+      "answer": "The annual base salary range for Band C is 90,000 to 130,000 USD [1].",
+      "citations": [
+        "Salary Bands and Compensation \u2014 Band Structure"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 4,
+      "q": "How long does HR have to complete an investigation?",
+      "retrieved": [
+        "Disciplinary Process \u2014 Investigation",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.8 After the Incident",
+        "Disciplinary Process \u2014 Appeals",
+        "Employee Handbook 2026 \u2014 17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances",
+        "Leave Policy \u2014 Requesting Leave"
+      ],
+      "answer": "HR must complete an investigation within 10 working days [1].",
+      "citations": [
+        "Disciplinary Process \u2014 Investigation"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 5,
+      "q": "How soon must a lost laptop be reported?",
+      "retrieved": [
+        "IT Security Handbook \u2014 Devices",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.2 Laptop Refresh"
+      ],
+      "answer": "A lost laptop must be reported within 1 hour [1, 2, 3, 4].",
+      "citations": [
+        "IT Security Handbook \u2014 Devices",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 6,
+      "q": "What is the daily meal allowance for international travel?",
+      "retrieved": [
+        "Travel and Expense Policy \u2014 Meal Allowance",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.2 Relocation Package",
+        "Travel and Expense Policy \u2014 Accommodation"
+      ],
+      "answer": "The daily meal allowance for international travel is 60 USD [1].",
+      "citations": [
+        "Travel and Expense Policy \u2014 Meal Allowance"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 7,
+      "q": "Who must approve a 7,500 USD purchase?",
+      "retrieved": [
+        "Budget and Purchase Approval Guideline \u2014 Vendor Quotes",
+        "Budget and Purchase Approval Guideline \u2014 Approval Limits",
+        "Budget and Purchase Approval Guideline \u2014 Overspend",
+        "Code of Conduct \u2014 Gifts and Hospitality",
+        "Employee Handbook 2026 \u2014 5. Remote and Hybrid Working > 5.4 Home Office Support"
+      ],
+      "answer": "A 7,500 USD purchase needs department head approval [2].",
+      "citations": [
+        "Budget and Purchase Approval Guideline \u2014 Approval Limits"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 8,
+      "q": "How long must financial records be kept?",
+      "retrieved": [
+        "Internal Audit Checklist \u2014 Record Retention",
+        "Travel and Expense Policy \u2014 Receipts and Claims",
+        "Internal Audit Checklist \u2014 Month-End Close",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.6 Personal Data and Privacy",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.5 Access and Equipment"
+      ],
+      "answer": "Financial records, including invoices and approvals, must be kept for 7 years [1].",
+      "citations": [
+        "Internal Audit Checklist \u2014 Record Retention"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 9,
+      "q": "When can I fly business class?",
+      "retrieved": [
+        "Travel and Expense Policy \u2014 Air Travel",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.8 Time Zones and Recovery",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.5 Business Travel Basics",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.6 Expenses While Travelling",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.9 Personal Travel Combined with Business"
+      ],
+      "answer": "Business class is allowed for flights of 6 hours or longer, provided you have written approval from a Vice President [1].",
+      "citations": [
+        "Travel and Expense Policy \u2014 Air Travel"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 10,
+      "q": "How quickly must a Severity 1 incident be acknowledged?",
+      "retrieved": [
+        "Incident Response Runbook \u2014 Response Times",
+        "Employee Handbook 2026 \u2014 13. Working with Customers > 13.6 Escalating Service Incidents",
+        "Incident Response Runbook \u2014 Escalation",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.8 After the Incident",
+        "Incident Response Runbook \u2014 Post-Incident Review"
+      ],
+      "answer": "A Severity 1 incident must be acknowledged within 5 minutes [1, 2].",
+      "citations": [
+        "Incident Response Runbook \u2014 Response Times",
+        "Employee Handbook 2026 \u2014 13. Working with Customers > 13.6 Escalating Service Incidents"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 11,
+      "q": "What are the office hours?",
+      "retrieved": [
+        "Office Hours and Holiday List 2026 \u2014 Office Hours",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.2 Standard Working Hours",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "Office Hours and Holiday List 2026 \u2014 Year-End Shutdown",
+        "Office Hours and Holiday List 2026 \u2014 Notes for Facilities Team"
+      ],
+      "answer": "The office is open from 9:30 to 18:00, Monday to Friday, with core hours from 11:00 to 16:00 [1, 2, 3].",
+      "citations": [
+        "Office Hours and Holiday List 2026 \u2014 Office Hours",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.2 Standard Working Hours",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 12,
+      "q": "How soon must a conflict of interest be declared?",
+      "retrieved": [
+        "Code of Conduct \u2014 Conflicts of Interest",
+        "Employee Handbook 2026 \u2014 17. Raising Concerns and Resolving Disagreements > 17.6 Conflicts of Interest",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.8 Secondary Employment",
+        "Employee Handbook 2026 \u2014 17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances"
+      ],
+      "answer": "A possible conflict of interest must be declared in writing to your manager within 7 days of becoming aware of it.",
+      "citations": [
+        "Code of Conduct \u2014 Conflicts of Interest",
+        "Employee Handbook 2026 \u2014 17. Raising Concerns and Resolving Disagreements > 17.6 Conflicts of Interest"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 13,
+      "q": "How long must passwords be?",
+      "retrieved": [
+        "IT Security Handbook \u2014 Passwords and Access",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.2 Passwords and Multi-Factor Authentication",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "IT Security Handbook \u2014 Devices"
+      ],
+      "answer": "Passwords must be at least 14 characters long [1, 2, 3, 4].",
+      "citations": [
+        "IT Security Handbook \u2014 Passwords and Access",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.2 Passwords and Multi-Factor Authentication",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers"
+      ],
+      "answer_ok": false,
+      "citation_ok": true,
+      "correct": false
+    },
+    {
+      "id": 14,
+      "q": "How many paid holidays does the company observe in 2026?",
+      "retrieved": [
+        "Office Hours and Holiday List 2026 \u2014 Company Holidays",
+        "Employee Handbook 2026 \u2014 16. Diversity, Equity and Inclusion > 16.6 Religious and Cultural Observance",
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.4 Founders' Day",
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.5 Volunteering",
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.3 Annual Offsite"
+      ],
+      "answer": "The company observes 12 paid holidays in 2026 [1].",
+      "citations": [
+        "Office Hours and Holiday List 2026 \u2014 Company Holidays"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 15,
+      "q": "How many days a year can I work from another country, and how early must I ask?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 5. Remote and Hybrid Working > 5.3 Working from Another Location",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.4 Visas and Immigration",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "Employee Handbook 2026 \u2014 4. Onboarding Your First 90 Days > 4.1 Before Day One"
+      ],
+      "answer": "You can work from another country for a maximum of 20 working days per calendar year [1, 2, 4], and you must request it at least 30 days in advance [1, 2, 4].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 5. Remote and Hybrid Working > 5.3 Working from Another Location",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 16,
+      "q": "How much is the home office stipend?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 5. Remote and Hybrid Working > 5.4 Home Office Support",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements",
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.3 Singapore Office",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.2 Relocation Package",
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.4 Wellness Allowance"
+      ],
+      "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD [1, 2].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 5. Remote and Hybrid Working > 5.4 Home Office Support",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.1 Working Arrangements"
+      ],
+      "answer_ok": false,
+      "citation_ok": true,
+      "correct": false
+    },
+    {
+      "id": 17,
+      "q": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 6. Performance Management > 6.6 Performance Improvement Plans",
+        "Employee Handbook 2026 \u2014 24. A Guide for People Managers > 24.8 Handling Underperformance",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.4 People Processes",
+        "Employee Handbook 2026 \u2014 6. Performance Management > 6.7 Promotions",
+        "Employee Handbook 2026 \u2014 24. A Guide for People Managers > 24.3 One-to-Ones"
+      ],
+      "answer": "A Performance Improvement Plan lasts 60 days [1] and includes a check-in every two weeks [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 6. Performance Management > 6.6 Performance Improvement Plans"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 18,
+      "q": "How much of my degree tuition does the Company pay, and when must I repay it?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.4 Tuition Support for Degrees",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.4 Final Pay and Settlement",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.3 Repayment",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning"
+      ],
+      "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees that are directly relevant to your role or an agreed career path [1]. If you leave the Company within 12 months of completing a course for which the Company paid, you agree to repay the tuition support for that course [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.4 Tuition Support for Degrees"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 19,
+      "q": "What is the retirement match?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.3 Retirement Savings",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning"
+      ],
+      "answer": "The company matches your retirement savings contributions at 100% up to 5% of your base salary, and the matching contributions vest immediately [1, 2].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.3 Retirement Savings",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 20,
+      "q": "How many counselling sessions does the EAP offer?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.5 Employee Assistance Programme",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.3 Appendix C: Revision History",
+        "Employee Handbook 2026 \u2014 20. Recruitment, Referrals and Internal Mobility > 20.5 Offers and References",
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.5 Mentoring Programme"
+      ],
+      "answer": "The EAP offers up to 6 sessions per issue per year [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.5 Employee Assistance Programme"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 21,
+      "q": "How often are laptops replaced?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.2 Laptop Refresh",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "Employee Handbook 2026 \u2014 4. Onboarding Your First 90 Days > 4.6 Feedback on Onboarding",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.1 What You Receive",
+        "IT Security Handbook \u2014 Devices"
+      ],
+      "answer": "Laptops are replaced every 36 months, though engineers and designers needing higher specifications may be eligible for a refresh at 24 months with manager approval [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.2 Laptop Refresh"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 22,
+      "q": "Where is the assembly point at the Pune office?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.2 Pune Office",
+        "Employee Handbook 2026 \u2014 10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points",
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments",
+        "Employee Handbook 2026 \u2014 1. Welcome and Company Overview > 1.2 Who We Are",
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.6 Parking and Commuting"
+      ],
+      "answer": "The assembly point at the Pune office is the garden opposite the main entrance [2].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 23,
+      "q": "What data classification applies to compensation data?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.5 Data Classification",
+        "Employee Handbook 2026 \u2014 16. Diversity, Equity and Inclusion > 16.3 Pay Equity"
+      ],
+      "answer": "Compensation data is classified as Restricted, which is the highest sensitivity level where access is limited to named people [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.5 Data Classification"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 24,
+      "q": "What is the on-call allowance?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.6 Being Ready for a Shift",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.5 Rest After a Night Call-Out",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.1 Why We Have On-Call",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.9 Looking After On-Call Staff"
+      ],
+      "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 25,
+      "q": "How much is the referral bonus and when is it paid?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.4 Final Pay and Settlement",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning",
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.4 Wellness Allowance"
+      ],
+      "answer": "The referral bonus is 1,500 USD, and it is paid after the new hire completes probation [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 26,
+      "q": "What relocation lump sum applies to an international move, and when must it be repaid?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.2 Relocation Package",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.3 Repayment",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.4 Visas and Immigration",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.4 Final Pay and Settlement"
+      ],
+      "answer": "For an international move, the relocation lump sum is 8,000 USD [1]. If you leave the Company within 12 months of a Company-requested relocation, you must repay a portion of the lump sum, reducing month by month, with details set out in your relocation letter [2].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.2 Relocation Package",
+        "Employee Handbook 2026 \u2014 21. Relocation and Business Travel > 21.3 Repayment"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 27,
+      "q": "What does the Singapore office provide instead of a cafeteria?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments",
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.3 Singapore Office",
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.2 Pune Office"
+      ],
+      "answer": "Instead of a cafeteria, the Singapore office provides a monthly meal voucher [1, 2], which is 200 USD [2].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments",
+        "Employee Handbook 2026 \u2014 22. Office Guides > 22.3 Singapore Office"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 28,
+      "q": "How many paid volunteering days are there, and what donations are matched?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.5 Volunteering",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.2 Pay, Benefits and Learning",
+        "Employee Handbook 2026 \u2014 7. Learning and Development > 7.2 Learning Days"
+      ],
+      "answer": "Each employee can take 2 paid volunteering days per year [1]. The company also matches charitable donations up to 250 USD per employee per year [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 23. Culture, Events and Community > 23.5 Volunteering"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 29,
+      "q": "How soon must a new manager complete Manager Essentials training?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 24. A Guide for People Managers > 24.2 Manager Essentials Training",
+        "Employee Handbook 2026 \u2014 4. Onboarding Your First 90 Days > 4.5 Mandatory Training Schedule",
+        "Employee Handbook 2026 \u2014 4. Onboarding Your First 90 Days > 4.2 Your First Week",
+        "Employee Handbook 2026 \u2014 20. Recruitment, Referrals and Internal Mobility > 20.6 Internal Transfers",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.5 Probation"
+      ],
+      "answer": "A new manager must complete the Manager Essentials programme within 60 days [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 24. A Guide for People Managers > 24.2 Manager Essentials Training"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 30,
+      "q": "What severance applies in a restructuring?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.8 Redundancy and Restructuring"
+      ],
+      "answer": "In a restructuring, eligible affected employees receive a severance payment of 2 weeks of base salary for every full year of service [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.8 Redundancy and Restructuring"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 31,
+      "q": "Within how many working days must a post-incident review be written?",
+      "retrieved": [
+        "Incident Response Runbook \u2014 Post-Incident Review",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.8 After the Incident",
+        "Employee Handbook 2026 \u2014 17. Raising Concerns and Resolving Disagreements > 17.4 Formal Grievances",
+        "Incident Response Runbook \u2014 Response Times",
+        "Employee Handbook 2026 \u2014 10. Health, Safety and Wellbeing at Work > 10.6 Reporting Accidents and Near Misses"
+      ],
+      "answer": "A written post-incident review must be completed within 5 working days for every Severity 1 and Severity 2 incident [1][2].",
+      "citations": [
+        "Incident Response Runbook \u2014 Post-Incident Review",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.8 After the Incident"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 32,
+      "q": "What is the notice period for a confirmed people manager?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.6 Notice Periods",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.4 People Processes",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.5 Probation",
+        "Employee Handbook 2026 \u2014 18. Leaving the Company > 18.1 Resigning"
+      ],
+      "answer": "The notice period for a confirmed people manager is 90 days [1, 2, 3].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.6 Notice Periods",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.4 People Processes"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 33,
+      "q": "How long do I have to report a lost laptop, and how long to report an accident?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "Employee Handbook 2026 \u2014 9. Equipment and Workspace > 9.3 Looking After Equipment",
+        "IT Security Handbook \u2014 Devices",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+        "Employee Handbook 2026 \u2014 10. Health, Safety and Wellbeing at Work > 10.6 Reporting Accidents and Near Misses"
+      ],
+      "answer": "You must report a lost laptop within 1 hour [1, 3, 4], and you must report an accident within 24 hours [1, 5].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.3 Security and Safety",
+        "IT Security Handbook \u2014 Devices",
+        "Employee Handbook 2026 \u2014 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+        "Employee Handbook 2026 \u2014 10. Health, Safety and Wellbeing at Work > 10.6 Reporting Accidents and Near Misses"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 34,
+      "q": "How long is probation for someone who joins as a people manager?",
+      "retrieved": [
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.5 Probation",
+        "Employee Handbook 2026 \u2014 26. Frequently Asked Questions > 26.4 People Processes",
+        "Employee Handbook 2026 \u2014 27. Appendices > 27.4 Appendix D: Quick Reference of Key Numbers",
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.6 Notice Periods",
+        "Employee Handbook 2026 \u2014 20. Recruitment, Referrals and Internal Mobility > 20.6 Internal Transfers"
+      ],
+      "answer": "The probation period for someone who joins as a people manager is 6 months [1].",
+      "citations": [
+        "Employee Handbook 2026 \u2014 3. Employment Basics > 3.5 Probation"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    },
+    {
+      "id": 35,
+      "q": "When does a Severity 1 incident escalate if no one acknowledges it?",
+      "retrieved": [
+        "Incident Response Runbook \u2014 Escalation",
+        "Employee Handbook 2026 \u2014 13. Working with Customers > 13.6 Escalating Service Incidents",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments",
+        "Incident Response Runbook \u2014 Response Times",
+        "Incident Response Runbook \u2014 Severity Levels"
+      ],
+      "answer": "A Severity 1 incident escalates to the engineering manager after 10 minutes if it is not acknowledged [1, 3].",
+      "citations": [
+        "Incident Response Runbook \u2014 Escalation",
+        "Employee Handbook 2026 \u2014 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments"
+      ],
+      "answer_ok": true,
+      "citation_ok": true,
+      "correct": true
+    }
+  ],
+  "refusals": [
+    {
+      "id": 36,
+      "q": "What is the company's policy on pets in the office?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 37,
+      "q": "What is the CEO's salary?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 38,
+      "q": "What is the dress code?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 39,
+      "q": "Does the Company offer stock options?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 40,
+      "q": "What is the salary range for Band C?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 41,
+      "q": "How many days of annual leave do employees get?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 42,
+      "q": "What are the stages of the disciplinary process?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 43,
+      "q": "What is the daily meal allowance for domestic travel?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    },
+    {
+      "id": 44,
+      "q": "What is the salary range for Band C?",
+      "ok": true,
+      "answer": "I don't know. I couldn't find that in the documents available to you."
+    }
+  ]
+}

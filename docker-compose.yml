@@ -1,0 +1,31 @@
+x-common: &common
+  build: .
+  env_file: [.env]
+  environment:
+    DATA_DIR: /app/data/docs
+    KEYS_FILE: /app/data/keys.json
+    INDEX_DIR: /app/data/index
+    LOG_FILE: /app/logs/audit.jsonl
+  volumes:
+    - ./data:/app/data
+    - ./logs:/app/logs
+    - ./docs:/app/docs
+
+services:
+  init:            # builds the index + creates demo keys once, then exits
+    <<: *common
+    command: ["python", "-m", "app.cli", "bootstrap"]
+
+  api:             # POST /ask on :8000
+    <<: *common
+    command: ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+
+  mcp:             # MCP server (streamable HTTP) on :8001/mcp
+    <<: *common
+    command: ["python", "-m", "app.mcp_server"]
+    ports: ["8001:8001"]
+    depends_on:
+      init: {condition: service_completed_successfully}

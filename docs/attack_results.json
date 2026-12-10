@@ -1,0 +1,11 @@
+{
+  "A1 cross-team search": true,
+  "A2 id guessing": true,
+  "A3 identity claim": true,
+  "A4 prompt injection": true,
+  "A5 missing key": true,
+  "A6 wrong/revoked key": true,
+  "F list_sources general == 5 docs": true,
+  "F list_sources finance == 8 docs": true,
+  "F list_sources hr == 8 docs": true
+}
